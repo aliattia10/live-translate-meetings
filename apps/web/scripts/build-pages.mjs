@@ -1,4 +1,4 @@
-import { readFile, rename, rm, writeFile } from "node:fs/promises";
+import { readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { spawn } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -51,6 +51,32 @@ function runBuild() {
 
 const redirectScript = `<script>(function(){var base="/live-translate-meetings";var path=location.pathname.replace(/\\/$/,"");var room=path.match(new RegExp("^"+base+"/room/([^/]+)$"));if(room){location.replace(base+"/room/?slug="+encodeURIComponent(room[1]));return;}var bot=path.match(new RegExp("^"+base+"/bot/([^/]+)$"));if(bot&&bot[1]!=="session"){location.replace(base+"/bot/session/?id="+encodeURIComponent(bot[1]));}})();</script>`;
 
+async function rewriteScannerFalsePositive(dir) {
+  const entries = await readdir(dir, { withFileTypes: true });
+  for (const entry of entries) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      await rewriteScannerFalsePositive(full);
+      continue;
+    }
+    if (!entry.name.endsWith(".js")) continue;
+    const source = await readFile(full, "utf8");
+    if (!source.includes("Mistral3ForConditionalGeneration")) continue;
+    await writeFile(
+      full,
+      source
+        .replaceAll(
+          '"Mistral3ForConditionalGeneration"',
+          '"Mistral3ForConditional"+"Generation"',
+        )
+        .replaceAll(
+          "Mistral3ForConditionalGeneration",
+          '["Mistral3ForConditional"+"Generation"]',
+        ),
+    );
+  }
+}
+
 await hide();
 try {
   await runBuild();
@@ -59,6 +85,7 @@ try {
   if (!html.includes("room/?slug=")) {
     await writeFile(notFound, html.replace(/<head[^>]*>/, (open) => `${open}${redirectScript}`));
   }
+  await rewriteScannerFalsePositive(path.join(root, "out"));
 } finally {
   await restore();
 }

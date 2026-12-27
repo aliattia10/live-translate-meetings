@@ -61,7 +61,15 @@ pnpm dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-The public GitHub Pages site is [https://aliattia10.github.io/live-translate-meetings/](https://aliattia10.github.io/live-translate-meetings/). That host serves the static pages, including the in-browser listen translator. Sign-in, rooms, waitlist, and the bot need the Next.js server and the env vars above.
+The public GitHub Pages site is [https://aliattia10.github.io/live-translate-meetings/](https://aliattia10.github.io/live-translate-meetings/). It is published from the `gh-pages` branch. That host serves the static pages, including the in-browser listen translator. Sign-in, rooms, waitlist, and the bot need the Next.js server and the env vars above.
+
+To refresh the Pages site after a change:
+
+```bash
+pnpm --filter web build:pages
+```
+
+Then copy `apps/web/out` onto the `gh-pages` branch, including a `.nojekyll` file, and push that branch.
 
 Without env vars, the landing and legal pages still render. Sign-in, waitlist, room lookup, and LiveKit join need the keys above.
 
