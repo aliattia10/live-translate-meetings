@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+.vercel
+.netlify
+coverage
+.turbo
+*.tsbuildinfo
+apps/web/apps
+apps/web/.pages-skip

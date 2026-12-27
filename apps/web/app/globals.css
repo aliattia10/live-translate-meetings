@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f4f1ea;
+  --ink: #1c1915;
+  --muted: #5c564c;
+  --accent: #0f5c4c;
+  --accent-ink: #f7f4ee;
+  --danger: #9b2c2c;
+  --surface: #fffdf8;
+  --line: #d9d2c5;
+  --caption: #141210;
+  --caption-ink: #f4f1ea;
+  --focus: #0f5c4c;
+  --radius: 8px;
+  --radius-panel: 12px;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-danger: var(--danger);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-caption: var(--caption);
+  --color-caption-ink: var(--caption-ink);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+::selection {
+  background: #d7ebe4;
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+a {
+  color: inherit;
+}

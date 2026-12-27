@@ -1,0 +1,6 @@
+{
+  "name": "translator-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LiveKit agent worker for STT, translation, captions, and optional TTS. Implemented in Slice 3."
+}

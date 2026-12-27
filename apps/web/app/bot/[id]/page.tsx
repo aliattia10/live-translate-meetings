@@ -1,0 +1,30 @@
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
+import { BotCaptions } from "@/components/bot-captions";
+
+export function generateStaticParams() {
+  return [{ id: "preview" }];
+}
+
+export default async function BotCaptionPage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  return (
+    <>
+      <SiteHeader />
+      <main className="mx-auto max-w-3xl px-4 py-12">
+        <h1 className="font-serif text-4xl">Call captions</h1>
+        <p className="mt-3 text-muted">
+          Choose the language you want to read. Share this page with the other attendants.
+        </p>
+        <div className="mt-8">
+          <BotCaptions id={id} />
+        </div>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}
