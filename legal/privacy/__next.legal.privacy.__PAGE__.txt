@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/live-translate-meetings/_next/static/chunks/05mbq2r8l78z4.js"
+3:I[63374,["$2"],"default"]
+4:I[80261,["$2"],"default"]
+d:"/live-translate-meetings/_next/static/chunks/0970lk0dl9ewg.js"
+e:I[39669,["$2","$d"],""]
+13:"ViewportBoundary"
+14:I[32641,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[32641,["$2"],"$15"]
+17:"$Sreact.suspense"
+:HL["/live-translate-meetings/_next/static/chunks/0md7juck2le8e.css","style"]
+6:X
+9:X
+9:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-4","children":[["$","$Le",null,{"href":"/","className":"font-serif text-xl tracking-tight","children":"BRAND_NAME"}],["$","nav",null,{"className":"flex flex-wrap items-center gap-x-4 gap-y-2 text-sm","children":[["$","$Le",null,{"href":"/listen","className":"text-muted hover:text-ink","children":"Listen"}],["$","$Le",null,{"href":"/bot","className":"text-muted hover:text-ink","children":"Bot"}],["$","$Le",null,{"href":"/#pricing","className":"text-muted hover:text-ink","children":"Pricing"}],["$","$Le",null,{"href":"/legal/privacy","className":"text-muted hover:text-ink","children":"Legal"}],["$","$Le",null,{"href":"/login","className":"whitespace-nowrap rounded-[8px] bg-accent px-3 py-2 text-accent-ink","children":"Host sign in"}]]}]]}]}],["$","main",null,{"className":"mx-auto max-w-3xl px-4 py-16","children":[["$","h1",null,{"className":"font-serif text-4xl","children":"Privacy"}],["$","div",null,{"className":"mt-6 space-y-4 text-muted","children":[["$","p",null,{"children":["BRAND_NAME"," stores host account details, room records, participant display names, language choices, and transcript lines needed to run a meeting."]}],["$","p",null,{"children":"Audio travels through LiveKit for the live session. Speech-to-text and translation providers process audio or text only when those services are configured. A listen session translates shared meeting audio in this browser when the free translator is used, and that audio is not uploaded. If a Gladia key is configured, the shared meeting audio is sent to Gladia so that language channel can be spoken. A meeting bot receives speech from the call after the host admits it."}],["$","p",null,{"children":["We do not sell meeting content. Hosts can request deletion of rooms and transcripts by writing to ","hello@example.com","."]}]]}]]}],["$","footer",null,{"className":"mt-16 border-t border-line","children":["$","div",null,{"className":"mx-auto flex max-w-5xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between","children":[["$","p",null,{"children":["BRAND_NAME"," · ","hello@example.com"]}],"$Lf"]}]}]],["$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$6"}}]]
+a:[["children",{"s":"privacy","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$9","s":"$6"},"c":"$Qc"}]]
+7:[["children",{"s":"legal","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/live-translate-meetings/_next/static/chunks/0md7juck2le8e.css","precedence":"next"}],["$","script","script-0",{"src":"/live-translate-meetings/_next/static/chunks/05mbq2r8l78z4.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"ygszPq_variable _4YNC5G_variable antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BRAND_NAME"}],["$","meta","1",{"name":"description","content":"Host a browser meeting. Each person picks the language they speak and the language they want to read. Captions and transcripts follow."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$6"}},"u":"$@19","b":"YKSORXajoPVkzue6WjWwg"}
+1a:I[32641,["$2"],"OutletBoundary"]
+f:["$","div",null,{"className":"flex gap-4","children":[["$","$Le",null,{"href":"/legal/privacy","children":"Privacy"}],["$","$Le",null,{"href":"/legal/terms","children":"Terms"}],["$","$Le",null,{"href":"/legal/open-source-notices","children":"Open source"}]]}]
+10:["$","script","script-0",{"src":"/live-translate-meetings/_next/static/chunks/0970lk0dl9ewg.js","async":true}]
+11:["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+6:300
+1b:null
+19:true
+6:C
+b:"$undefined"
+8:"$undefined"
+5:"$undefined"
+18:"$undefined"
+12:"$undefined"

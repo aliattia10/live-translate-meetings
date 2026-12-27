@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/live-translate-meetings/_next/static/chunks/05mbq2r8l78z4.js"
+3:I[63374,["$2"],"default"]
+4:I[80261,["$2"],"default"]
+d:"/live-translate-meetings/_next/static/chunks/0970lk0dl9ewg.js"
+e:I[39669,["$2","$d"],""]
+11:"ViewportBoundary"
+12:I[32641,["$2"],"$11"]
+13:"MetadataBoundary"
+14:I[32641,["$2"],"$13"]
+15:"$Sreact.suspense"
+:HL["/live-translate-meetings/_next/static/chunks/0md7juck2le8e.css","style"]
+6:X
+9:X
+9:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","header",null,{"className":"border-b border-line","children":["$","div",null,{"className":"mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-4","children":[["$","$Le",null,{"href":"/","className":"font-serif text-xl tracking-tight","children":"BRAND_NAME"}],["$","nav",null,{"className":"flex flex-wrap items-center gap-x-4 gap-y-2 text-sm","children":[["$","$Le",null,{"href":"/listen","className":"text-muted hover:text-ink","children":"Listen"}],["$","$Le",null,{"href":"/bot","className":"text-muted hover:text-ink","children":"Bot"}],["$","$Le",null,{"href":"/#pricing","className":"text-muted hover:text-ink","children":"Pricing"}],["$","$Le",null,{"href":"/legal/privacy","className":"text-muted hover:text-ink","children":"Legal"}],["$","$Le",null,{"href":"/login","className":"whitespace-nowrap rounded-[8px] bg-accent px-3 py-2 text-accent-ink","children":"Host sign in"}]]}]]}]}],["$","main",null,{"className":"mx-auto max-w-3xl px-4 py-16","children":[["$","h1",null,{"className":"font-serif text-4xl","children":"Terms"}],["$","div",null,{"className":"mt-6 space-y-4 text-muted","children":[["$","p",null,{"children":["BRAND_NAME"," is an MVP for hosted multilingual meetings. Billing and downloadable transcripts are planned and are not live yet. A listen session can speak a translation of shared meeting audio in this browser."]}],["$","p",null,{"children":"Hosts and attendants are responsible for telling participants that speech may be transcribed and translated, including when a bot joins a Zoom or Google Meet call. Do not use the service for unlawful recording."}],["$","p",null,{"children":["The service is provided as-is during the pilot. Contact ","hello@example.com"," with questions."]}]]}]]}],["$","footer",null,{"className":"mt-16 border-t border-line","children":["$","div",null,{"className":"mx-auto flex max-w-5xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between","children":[["$","p",null,{"children":["BRAND_NAME"," · ","hello@example.com"]}],["$","div",null,{"className":"flex gap-4","children":[["$","$Le",null,{"href":"/legal/privacy","children":"Privacy"}],["$","$Le",null,{"href":"/legal/terms","children":"Terms"}],["$","$Le",null,{"href":"/legal/open-source-notices","children":"Open source"}]]}]]}]}]],[["$","script","script-0",{"src":"/live-translate-meetings/_next/static/chunks/0970lk0dl9ewg.js","async":true}]],"$Lf"]}],"p":"$@10","v":null,"s":"$6"}}]]
+a:[["children",{"s":"terms","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$9","s":"$6"},"c":"$Qc"}]]
+7:[["children",{"s":"legal","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/live-translate-meetings/_next/static/chunks/0md7juck2le8e.css","precedence":"next"}],["$","script","script-0",{"src":"/live-translate-meetings/_next/static/chunks/05mbq2r8l78z4.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"ygszPq_variable _4YNC5G_variable antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BRAND_NAME"}],["$","meta","1",{"name":"description","content":"Host a browser meeting. Each person picks the language they speak and the language they want to read. Captions and transcripts follow."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$6"}},"u":"$@17","b":"YKSORXajoPVkzue6WjWwg"}
+18:I[32641,["$2"],"OutletBoundary"]
+f:["$","$L18",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]
+6:300
+19:null
+17:true
+6:C
+b:"$undefined"
+8:"$undefined"
+5:"$undefined"
+16:"$undefined"
+10:"$undefined"
